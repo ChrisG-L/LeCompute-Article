@@ -5,6 +5,7 @@ Annuaire des articles publiés sur [LeCompute](https://lecompute.fr/).
 
 ## Killian Pluenet
 
+- **6 décembre 2026**, [Kyber Galaxy, comment NVIDIA et SpaceX veulent faire tourner 72 GPU en orbite](https://lecompute.fr/couts/nvidia-kyber-galaxy-spacex/)
 - **3 décembre 2026**, [Pourquoi NVIDIA confie la génération des réponses à Cerebras](https://lecompute.fr/runtimes/nvidia-cerebras-inference-kv-cache/)
 - **24 novembre 2026**, [Comment Meta diversifie son infrastructure IA avec AMD et les TPU de Google](https://lecompute.fr/silicon/meta-amd-google-tpu-infrastructure-ia/)
 - **11 novembre 2026**, [EmbeddingGemma 2 : chercher dans ses fichiers sans cloud](https://lecompute.fr/edge-ai/embeddinggemma-2-recherche-multimodale-locale/)

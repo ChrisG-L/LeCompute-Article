@@ -5,6 +5,7 @@ Annuaire des articles publiés sur [LeCompute](https://lecompute.fr/).
 
 ## Killian Pluenet
 
+- **12 décembre 2026**, [FastFlowLM et EmbeddingGemma, retrouver la fin d’une notice après une erreur 400](https://lecompute.fr/edge-ai/fastflowlm-embeddinggemma-erreur-400/)
 - **6 décembre 2026**, [Kyber Galaxy, comment NVIDIA et SpaceX veulent faire tourner 72 GPU en orbite](https://lecompute.fr/couts/nvidia-kyber-galaxy-spacex/)
 - **3 décembre 2026**, [Pourquoi NVIDIA confie la génération des réponses à Cerebras](https://lecompute.fr/runtimes/nvidia-cerebras-inference-kv-cache/)
 - **24 novembre 2026**, [Comment Meta diversifie son infrastructure IA avec AMD et les TPU de Google](https://lecompute.fr/silicon/meta-amd-google-tpu-infrastructure-ia/)
@@ -28,7 +29,7 @@ Annuaire des articles publiés sur [LeCompute](https://lecompute.fr/).
 - **21 août 2026**, [Mac Studio M3 Ultra 96 Go : quels LLM locaux tiennent encore ?](https://lecompute.fr/silicon/mac-studio-m3-ultra-96-go-llm-local/)
 - **18 août 2026**, [RTX PRO 6000 ou trois RTX 5090 : 96 Go ne font pas une mémoire unique](https://lecompute.fr/silicon/rtx-pro-6000-ou-trois-rtx-5090/)
 - **15 août 2026**, [vLLM 0.27 : le KV cache devient pair-à-pair](https://lecompute.fr/runtimes/vllm-0-27-kv-cache-p2p/)
-- **12 août 2026**, [RTX Spark sous Windows : CUDA est natif, la pile LLM ne l'est pas encore](https://lecompute.fr/silicon/rtx-spark-windows-pile-llm/)
+- **12 août 2026**, [Faire tourner PyTorch, llama.cpp et vLLM sur RTX Spark sous Windows](https://lecompute.fr/silicon/rtx-spark-windows-pile-llm/)
 - **9 août 2026**, [Kimi K3 ouvre 2,8 T de paramètres, pas un modèle local](https://lecompute.fr/runtimes/kimi-k3-open-weights-serving/)
 - **28 juillet 2026**, [AMD Infera face à Dynamo et llm-d : le routeur prend le contrôle](https://lecompute.fr/runtimes/infera-dynamo-llm-d-orchestration/)
 - **24 juillet 2026**, [AMD MI455X contre NVIDIA Rubin : la mémoire suffit-elle à battre NVLink ?](https://lecompute.fr/silicon/mi455x-vs-nvidia-rubin/)

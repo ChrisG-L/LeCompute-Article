@@ -5,6 +5,7 @@ Annuaire des articles publiés sur [LeCompute](https://lecompute.fr/).
 
 ## Killian Pluenet
 
+- **13 décembre 2026**, [Comment Kubernetes améliore la gestion des GPU pour l’entraînement des modèles d’IA](https://lecompute.fr/runtimes/kubernetes-kueue-karpenter-attente-gpu/)
 - **12 décembre 2026**, [FastFlowLM et EmbeddingGemma, retrouver la fin d’une notice après une erreur 400](https://lecompute.fr/edge-ai/fastflowlm-embeddinggemma-erreur-400/)
 - **6 décembre 2026**, [Kyber Galaxy, comment NVIDIA et SpaceX veulent faire tourner 72 GPU en orbite](https://lecompute.fr/couts/nvidia-kyber-galaxy-spacex/)
 - **3 décembre 2026**, [Pourquoi NVIDIA confie la génération des réponses à Cerebras](https://lecompute.fr/runtimes/nvidia-cerebras-inference-kv-cache/)

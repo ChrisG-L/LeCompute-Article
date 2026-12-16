@@ -5,6 +5,7 @@ Annuaire des articles publiés sur [LeCompute](https://lecompute.fr/).
 
 ## Killian Pluenet
 
+- **16 décembre 2026**, [Pourquoi la panne de Microsoft Azure a duré plus de 11 heures](https://lecompute.fr/couts/panne-microsoft-azure-stockage-decembre-2026/)
 - **15 décembre 2026**, [Sur Radeon Pro VII, la mise à jour de llama.cpp accélère-t-elle les prompts ?](https://lecompute.fr/runtimes/llama-cpp-vulkan-radeon-pro-vii-prompts/)
 - **14 décembre 2026**, [Comment Gravity Linux fait tourner des jeux Windows sur les Mac M4](https://lecompute.fr/kernel-perf/gravity-linux-mac-m4-jeux-windows-vulkan/)
 - **13 décembre 2026**, [Comment Kubernetes améliore la gestion des GPU pour l’entraînement des modèles d’IA](https://lecompute.fr/runtimes/kubernetes-kueue-karpenter-attente-gpu/)

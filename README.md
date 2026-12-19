@@ -5,6 +5,7 @@ Annuaire des articles publiés sur [LeCompute](https://lecompute.fr/).
 
 ## Killian Pluenet
 
+- **19 décembre 2026**, [Avec GPT-Live-1.2, ChatGPT suit la vidéo pendant qu’il vous parle](https://lecompute.fr/runtimes/gpt-live-1-2-chatgpt-video-direct/)
 - **18 décembre 2026**, [Mistral 5 arrive avec Nano et Flash, deux modèles d’IA conçus avec NVIDIA](https://lecompute.fr/runtimes/mistral-5-nano-flash-architecture-experts/)
 - **17 décembre 2026**, [DeepSeek V4.1 Flash peut-il accélérer votre agent de code ?](https://lecompute.fr/runtimes/deepseek-v41-flash-appels-outils-paralleles/)
 - **16 décembre 2026**, [Pourquoi la panne de Microsoft Azure a duré plus de 11 heures](https://lecompute.fr/couts/panne-microsoft-azure-stockage-decembre-2026/)

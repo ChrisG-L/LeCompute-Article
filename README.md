@@ -76,6 +76,7 @@ Annuaire des articles publiés sur [LeCompute](https://lecompute.fr/).
 
 ## Christophe Gerardin
 
+- **23 décembre 2026**, [Coda peut-il libérer la mémoire du GPU sans ralentir les réponses ?](https://lecompute.fr/runtimes/coda-cache-kv-gpu/)
 - **30 novembre 2026**, [Jusqu’où les GPU de l’IA peuvent-ils accélérer la double précision ?](https://lecompute.fr/kernel-perf/fp64-sc26-ozaki-rubin-hpc/)
 - **27 novembre 2026**, [Et si un LLM décompressait ses poids au moment de les lire ?](https://lecompute.fr/edge-ai/lazyweights-llm-embarque-decompression-poids/)
 - **21 novembre 2026**, [AMD MEXT peut-il réduire la facture de RAM sans ralentir les tâches ?](https://lecompute.fr/couts/amd-mext-ssd-dram-cout-par-tache/)

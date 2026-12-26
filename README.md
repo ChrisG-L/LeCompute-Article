@@ -5,6 +5,7 @@ Annuaire des articles publiés sur [LeCompute](https://lecompute.fr/).
 
 ## Killian Pluenet
 
+- **25 décembre 2026**, [TrendForce prévoit des SSD moins chers et une RAM plus chère pour les PC début 2027](https://lecompute.fr/silicon/prix-ssd-ram-2027-trendforce/)
 - **23 décembre 2026**, [Amazon finance l’étude de douze petits réacteurs nucléaires en Pennsylvanie](https://lecompute.fr/silicon/amazon-beaver-valley-reacteurs-nucleaires/)
 - **22 décembre 2026**, [Anthropic lance Claude 3D Builds pour concevoir des pièces à imprimer en 3D](https://lecompute.fr/runtimes/claude-3d-builds-opus-56-impression-3d/)
 - **20 décembre 2026**, [Meta lance Muse Glimmer 1.5 et vise un million de tokens sur PC](https://lecompute.fr/runtimes/meta-muse-glimmer-1-5-million-tokens-pc/)
@@ -76,6 +77,7 @@ Annuaire des articles publiés sur [LeCompute](https://lecompute.fr/).
 
 ## Christophe Gerardin
 
+- **25 décembre 2026**, [Comment Linux repère le temps perdu à libérer de la mémoire](https://lecompute.fr/kernel-perf/linux-psi-pression-memoire/)
 - **23 décembre 2026**, [Coda peut-il libérer la mémoire du GPU sans ralentir les réponses ?](https://lecompute.fr/runtimes/coda-cache-kv-gpu/)
 - **30 novembre 2026**, [Jusqu’où les GPU de l’IA peuvent-ils accélérer la double précision ?](https://lecompute.fr/kernel-perf/fp64-sc26-ozaki-rubin-hpc/)
 - **27 novembre 2026**, [Et si un LLM décompressait ses poids au moment de les lire ?](https://lecompute.fr/edge-ai/lazyweights-llm-embarque-decompression-poids/)

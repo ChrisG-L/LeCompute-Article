@@ -5,6 +5,7 @@ Annuaire des articles publiés sur [LeCompute](https://lecompute.fr/).
 
 ## Killian Pluenet
 
+- **27 décembre 2026**, [Comment CXL permet à plusieurs serveurs de puiser dans la même réserve de RAM](https://lecompute.fr/silicon/cxl-memoire-serveurs-ram-memtide/)
 - **25 décembre 2026**, [TrendForce prévoit des SSD moins chers et une RAM plus chère pour les PC début 2027](https://lecompute.fr/silicon/prix-ssd-ram-2027-trendforce/)
 - **23 décembre 2026**, [Amazon finance l’étude de douze petits réacteurs nucléaires en Pennsylvanie](https://lecompute.fr/silicon/amazon-beaver-valley-reacteurs-nucleaires/)
 - **22 décembre 2026**, [Anthropic lance Claude 3D Builds pour concevoir des pièces à imprimer en 3D](https://lecompute.fr/runtimes/claude-3d-builds-opus-56-impression-3d/)

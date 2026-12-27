@@ -78,6 +78,7 @@ Annuaire des articles publiés sur [LeCompute](https://lecompute.fr/).
 
 ## Christophe Gerardin
 
+- **27 décembre 2026**, [Au Japon, comment vérifier le bruit d’un centre de données ?](https://lecompute.fr/couts/japon-bruit-centres-donnees/)
 - **26 décembre 2026**, [Qui surveille les agents quand ils travaillent en parallèle ?](https://lecompute.fr/runtimes/agents-paralleles-supervision-humaine/)
 - **25 décembre 2026**, [Comment Linux repère le temps perdu à libérer de la mémoire](https://lecompute.fr/kernel-perf/linux-psi-pression-memoire/)
 - **23 décembre 2026**, [Coda peut-il libérer la mémoire du GPU sans ralentir les réponses ?](https://lecompute.fr/runtimes/coda-cache-kv-gpu/)

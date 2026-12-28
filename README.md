@@ -5,6 +5,7 @@ Annuaire des articles publiés sur [LeCompute](https://lecompute.fr/).
 
 ## Killian Pluenet
 
+- **28 décembre 2026**, [Le nouveau pilote NVMe de Windows 11 va‑t‑il accélérer votre SSD ?](https://lecompute.fr/kernel-perf/windows-11-pilote-nvme-natif-ssd/)
 - **27 décembre 2026**, [Comment CXL permet à plusieurs serveurs de puiser dans la même réserve de RAM](https://lecompute.fr/silicon/cxl-memoire-serveurs-ram-memtide/)
 - **25 décembre 2026**, [TrendForce prévoit des SSD moins chers et une RAM plus chère pour les PC début 2027](https://lecompute.fr/silicon/prix-ssd-ram-2027-trendforce/)
 - **23 décembre 2026**, [Amazon finance l’étude de douze petits réacteurs nucléaires en Pennsylvanie](https://lecompute.fr/silicon/amazon-beaver-valley-reacteurs-nucleaires/)

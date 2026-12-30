@@ -5,6 +5,7 @@ Annuaire des articles publiés sur [LeCompute](https://lecompute.fr/).
 
 ## Killian Pluenet
 
+- **30 décembre 2026**, [Moore Threads dévoile la MTT S180, une carte graphique de 96 Go pour le jeu et l’IA locale](https://lecompute.fr/silicon/moore-threads-mtt-s180-96-go-ia-locale/)
 - **28 décembre 2026**, [Le nouveau pilote NVMe de Windows 11 va‑t‑il accélérer votre SSD ?](https://lecompute.fr/kernel-perf/windows-11-pilote-nvme-natif-ssd/)
 - **27 décembre 2026**, [Comment CXL permet à plusieurs serveurs de puiser dans la même réserve de RAM](https://lecompute.fr/silicon/cxl-memoire-serveurs-ram-memtide/)
 - **25 décembre 2026**, [TrendForce prévoit des SSD moins chers et une RAM plus chère pour les PC début 2027](https://lecompute.fr/silicon/prix-ssd-ram-2027-trendforce/)

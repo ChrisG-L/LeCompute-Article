@@ -80,6 +80,7 @@ Annuaire des articles publiés sur [LeCompute](https://lecompute.fr/).
 
 ## Christophe Gerardin
 
+- **31 décembre 2026**, [Choisir Paris sur AWS suffit-il à faire tourner Claude en France ?](https://lecompute.fr/runtimes/bedrock-claude-region-paris/)
 - **30 décembre 2026**, [SSD chez Tencent, comment sept pannes sur dix échappent aux alertes](https://lecompute.fr/silicon/ssd-panne-alerte-remplacement-tencent/)
 - **29 décembre 2026**, [Comment Google et Microsoft s’approvisionnent dans leurs vieux serveurs](https://lecompute.fr/silicon/serveurs-reemploi-pieces-google-microsoft/)
 - **27 décembre 2026**, [Au Japon, comment vérifier le bruit d’un centre de données ?](https://lecompute.fr/couts/japon-bruit-centres-donnees/)
